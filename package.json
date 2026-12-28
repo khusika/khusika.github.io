@@ -1,7 +1,7 @@
 {
   "devDependencies": {
     "purgecss": "^9.1.0",
-    "vnu-jar": "^26.11.17"
+    "vnu-jar": "^26.12.22"
   },
   "scripts": {
     "reinstall": "rm -rf node_modules && npm ci",
